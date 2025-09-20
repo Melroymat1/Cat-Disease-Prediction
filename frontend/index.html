@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cat Disease Prediction</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Cat Disease Prediction</h1>
+            <p>Enter your cat's symptoms and information to predict potential diseases</p>
+        </header>
+
+        <div class="form-container">
+            <form id="prediction-form">
+                <div class="form-group">
+                    <label for="age">Age (years)</label>
+                    <input type="number" id="age" name="age" min="0" max="30" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="sex">Sex</label>
+                    <select id="sex" name="sex" required>
+                        <option value="">Select</option>
+                        <option value="M">Male</option>
+                        <option value="F">Female</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="breed">Breed</label>
+                    <select id="breed" name="breed" required>
+                        <option value="">Select</option>
+                        <option value="Domestic">Domestic</option>
+                        <option value="Maine Coon">Maine Coon</option>
+                        <option value="Persian">Persian</option>
+                        <option value="Siamese">Siamese</option>
+                        <option value="Ragdoll">Ragdoll</option>
+                        <option value="Bengal">Bengal</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="weight">Weight (kg)</label>
+                    <input type="number" id="weight" name="weight" min="0" max="20" step="0.1" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="neutered">Neutered</label>
+                    <select id="neutered" name="neutered" required>
+                        <option value="">Select</option>
+                        <option value="Yes">Yes</option>
+                        <option value="No">No</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="vaccination_status">Vaccination Status</label>
+                    <select id="vaccination_status" name="vaccination_status" required>
+                        <option value="">Select</option>
+                        <option value="UpToDate">Up To Date</option>
+                        <option value="NotUpToDate">Not Up To Date</option>
+                    </select>
+                </div>
+
+                <div class="symptoms-container">
+                    <h3>Symptoms</h3>
+                    <div class="symptom-grid">
+                        <div class="symptom-item">
+                            <input type="checkbox" id="vomiting" name="vomiting" value="1">
+                            <label for="vomiting">Vomiting</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="lethargy" name="lethargy" value="1">
+                            <label for="lethargy">Lethargy</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="loss_of_appetite" name="loss_of_appetite" value="1">
+                            <label for="loss_of_appetite">Loss of Appetite</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="sneezing" name="sneezing" value="1">
+                            <label for="sneezing">Sneezing</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="coughing" name="coughing" value="1">
+                            <label for="coughing">Coughing</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="increased_thirst" name="increased_thirst" value="1">
+                            <label for="increased_thirst">Increased Thirst</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="frequent_urination" name="frequent_urination" value="1">
+                            <label for="frequent_urination">Frequent Urination</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="diarrhea" name="diarrhea" value="1">
+                            <label for="diarrhea">Diarrhea</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="skin_lesions" name="skin_lesions" value="1">
+                            <label for="skin_lesions">Skin Lesions</label>
+                        </div>
+                        <div class="symptom-item">
+                            <input type="checkbox" id="abnormal_grooming" name="abnormal_grooming" value="1">
+                            <label for="abnormal_grooming">Abnormal Grooming</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="previous_medical_history">Previous Medical History</label>
+                    <select id="previous_medical_history" name="previous_medical_history" required>
+                        <option value="">Select</option>
+                        <option value="None">None</option>
+                        <option value="CKD">Chronic Kidney Disease</option>
+                        <option value="Diabetes">Diabetes</option>
+                        <option value="FIV">FIV</option>
+                        <option value="Parasites">Parasites</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="environmental_exposure">Environmental Exposure</label>
+                    <select id="environmental_exposure" name="environmental_exposure" required>
+                        <option value="">Select</option>
+                        <option value="Indoor">Indoor</option>
+                        <option value="Outdoor">Outdoor</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="current_medications">Current Medications</label>
+                    <select id="current_medications" name="current_medications" required>
+                        <option value="">Select</option>
+                        <option value="None">None</option>
+                        <option value="Antibiotics">Antibiotics</option>
+                        <option value="Steroids">Steroids</option>
+                        <option value="Insulin">Insulin</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="submit-btn">Predict Disease</button>
+            </form>
+        </div>
+
+        <div id="result" class="result-container hidden">
+            <h2>Prediction Result</h2>
+            <div class="result-content">
+                <p><strong>Predicted Disease:</strong> <span id="predicted-disease"></span></p>
+                <p><strong>Confidence:</strong> <span id="confidence"></span></p>
+                <p><strong>Advice:</strong> <span id="advice"></span></p>
+            </div>
+            <button id="new-prediction" class="new-btn">New Prediction</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2024 Cat Disease Prediction System</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

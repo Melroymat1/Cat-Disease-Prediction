@@ -1,0 +1,221 @@
+Cat_ID,Age,Sex,Breed,Weight,Neutered,Vaccination_Status,Vomiting,Lethargy,Loss_of_Appetite,Sneezing,Coughing,Increased_Thirst,Frequent_Urination,Diarrhea,Skin_Lesions,Abnormal_Grooming,Previous_Medical_History,Environmental_Exposure,Current_Medications,Disease_Diagnosis
+CAT1000,15,M,Maine Coon,6,No,UpToDate,0,1,1,0,0,1,0,0,0,1,None,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1001,1,M,Ragdoll,7,No,NotUpToDate,1,0,1,1,1,1,1,0,0,1,CKD,Indoor,Steroids,Lymphoma
+CAT1002,13,F,Bengal,6,No,UpToDate,1,1,0,0,0,0,1,0,1,0,None,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1003,14,F,Maine Coon,6,Yes,UpToDate,1,0,1,1,1,1,1,1,0,0,CKD,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1004,9,M,Maine Coon,4,Yes,UpToDate,0,1,1,1,0,1,0,0,0,0,Diabetes,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1005,8,F,Domestic,7,Yes,NotUpToDate,1,1,0,0,0,0,1,0,1,0,Parasites,Outdoor,Steroids,Feline Infectious Peritonitis
+CAT1006,16,F,Ragdoll,7,Yes,UpToDate,0,1,1,0,0,1,0,1,1,1,Diabetes,Indoor,Insulin,Eosinophilic Granuloma
+CAT1007,2,F,Domestic,5,No,UpToDate,0,1,0,0,0,0,1,1,1,0,FIV,Indoor,None,Feline Infectious Peritonitis
+CAT1008,15,M,Bengal,6,Yes,UpToDate,0,0,0,1,0,1,0,0,0,1,Parasites,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1009,11,M,Maine Coon,4,Yes,NotUpToDate,0,1,0,1,1,0,0,0,1,1,FIV,Indoor,Steroids,FIV
+CAT1010,11,M,Bengal,6,Yes,NotUpToDate,1,0,1,1,1,1,0,1,1,1,Diabetes,Indoor,Antibiotics,FIV
+CAT1011,13,F,Ragdoll,8,No,UpToDate,0,0,0,0,0,1,0,1,0,1,Parasites,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1012,2,F,Maine Coon,4,Yes,NotUpToDate,1,1,1,0,1,0,1,1,1,0,None,Indoor,Steroids,Lymphoma
+CAT1013,15,F,Maine Coon,6,No,NotUpToDate,0,1,0,0,0,0,0,0,1,0,None,Indoor,None,Diabetes Mellitus
+CAT1014,12,M,Domestic,6,Yes,NotUpToDate,1,0,1,0,0,1,1,0,0,0,None,Indoor,Insulin,Eosinophilic Granuloma
+CAT1015,8,F,Persian,5,No,NotUpToDate,1,1,1,0,0,0,0,1,1,1,FIV,Outdoor,None,Diabetes Mellitus
+CAT1016,14,F,Ragdoll,4,No,UpToDate,1,0,0,1,1,0,1,0,0,1,FIV,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1017,6,M,Maine Coon,7,Yes,UpToDate,0,1,0,1,0,1,0,0,1,0,None,Outdoor,Steroids,Lymphoma
+CAT1018,9,F,Siamese,3,No,NotUpToDate,1,0,0,1,0,0,0,1,0,1,Parasites,Outdoor,Antibiotics,Lymphoma
+CAT1019,14,F,Maine Coon,4,No,NotUpToDate,0,0,0,1,0,1,0,0,0,1,Parasites,Indoor,Antibiotics,FIV
+CAT1020,2,F,Bengal,4,No,NotUpToDate,0,1,0,1,1,1,1,1,1,1,None,Outdoor,Insulin,Diabetes Mellitus
+CAT1021,2,M,Ragdoll,8,No,UpToDate,0,0,1,0,1,0,1,0,0,1,None,Indoor,Steroids,FIV
+CAT1022,1,M,Domestic,6,No,UpToDate,1,1,0,1,0,0,0,0,1,1,Parasites,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1023,10,F,Maine Coon,4,Yes,NotUpToDate,0,1,1,1,1,0,0,1,0,0,Diabetes,Indoor,Antibiotics,Lymphoma
+CAT1024,14,F,Persian,4,No,NotUpToDate,1,1,1,0,0,0,1,1,1,1,None,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1025,2,F,Persian,6,Yes,UpToDate,1,1,0,1,0,0,1,1,1,1,FIV,Outdoor,Steroids,Lymphoma
+CAT1026,11,M,Maine Coon,3,Yes,NotUpToDate,0,1,1,1,1,0,1,1,1,1,CKD,Indoor,Steroids,Eosinophilic Granuloma
+CAT1027,10,M,Bengal,4,No,UpToDate,1,1,0,1,1,1,1,0,0,0,Diabetes,Indoor,Antibiotics,Diabetes Mellitus
+CAT1028,8,M,Siamese,8,Yes,UpToDate,1,1,1,0,0,1,0,1,1,1,Diabetes,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1029,16,F,Maine Coon,5,Yes,NotUpToDate,1,0,1,1,1,0,0,1,1,1,Parasites,Outdoor,Steroids,Lymphoma
+CAT1030,5,F,Ragdoll,5,Yes,NotUpToDate,0,1,1,0,1,1,0,1,1,1,FIV,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1031,6,M,Ragdoll,6,Yes,NotUpToDate,0,0,1,1,0,1,0,0,0,0,FIV,Indoor,None,Eosinophilic Granuloma
+CAT1032,3,M,Persian,5,Yes,NotUpToDate,0,1,0,1,1,1,1,0,1,0,CKD,Outdoor,Insulin,FIV
+CAT1033,6,F,Ragdoll,8,No,UpToDate,1,0,1,1,0,1,0,1,0,0,None,Indoor,None,Eosinophilic Granuloma
+CAT1034,14,M,Domestic,7,Yes,NotUpToDate,0,0,1,0,0,0,1,1,1,1,CKD,Indoor,Antibiotics,FIV
+CAT1035,1,F,Domestic,8,No,NotUpToDate,0,1,0,1,0,0,0,1,1,0,Diabetes,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1036,14,F,Siamese,6,No,UpToDate,1,1,0,1,1,0,0,0,0,0,Diabetes,Indoor,Steroids,Diabetes Mellitus
+CAT1037,8,F,Maine Coon,6,Yes,NotUpToDate,1,0,0,1,0,0,1,1,0,0,Parasites,Indoor,Steroids,Eosinophilic Granuloma
+CAT1038,15,F,Persian,3,Yes,UpToDate,0,0,0,0,1,0,1,1,1,1,Parasites,Indoor,Steroids,Diabetes Mellitus
+CAT1039,6,M,Bengal,6,No,UpToDate,1,0,0,1,0,0,1,0,0,1,None,Outdoor,Steroids,Chronic Kidney Disease
+CAT1040,7,F,Persian,8,No,UpToDate,1,0,1,1,0,0,0,1,0,1,Parasites,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1041,13,M,Bengal,5,Yes,NotUpToDate,0,1,0,1,0,0,0,1,1,1,FIV,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1042,5,F,Ragdoll,8,No,NotUpToDate,1,1,1,1,1,0,1,1,1,1,Diabetes,Indoor,Steroids,Feline Infectious Peritonitis
+CAT1043,1,F,Domestic,3,Yes,NotUpToDate,1,1,1,0,0,0,1,0,0,0,Diabetes,Outdoor,Antibiotics,Diabetes Mellitus
+CAT1044,11,M,Siamese,6,No,NotUpToDate,1,1,1,1,0,0,0,0,0,0,None,Indoor,Insulin,Lymphoma
+CAT1045,12,F,Bengal,6,No,NotUpToDate,1,0,0,0,0,1,0,0,0,0,FIV,Indoor,None,Chronic Kidney Disease
+CAT1046,7,M,Bengal,7,Yes,NotUpToDate,1,0,1,0,1,0,0,1,0,0,None,Outdoor,None,Chronic Kidney Disease
+CAT1047,3,M,Maine Coon,3,No,NotUpToDate,1,0,0,0,0,0,0,0,1,1,Diabetes,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1048,13,M,Ragdoll,3,No,UpToDate,1,1,1,1,0,1,0,0,0,0,Diabetes,Outdoor,Steroids,Lymphoma
+CAT1049,16,M,Domestic,7,Yes,NotUpToDate,0,1,0,0,0,0,1,0,1,0,None,Outdoor,Antibiotics,FIV
+CAT1050,6,M,Siamese,6,Yes,NotUpToDate,1,0,0,1,0,0,0,0,1,1,FIV,Outdoor,Antibiotics,Feline Infectious Peritonitis
+CAT1051,14,M,Persian,7,Yes,NotUpToDate,0,1,0,1,0,1,1,0,0,1,FIV,Outdoor,None,Diabetes Mellitus
+CAT1052,11,F,Ragdoll,3,Yes,UpToDate,0,1,1,1,0,0,0,0,1,1,CKD,Outdoor,Insulin,FIV
+CAT1053,7,F,Persian,3,Yes,NotUpToDate,0,1,0,1,1,1,0,1,1,0,Parasites,Outdoor,Insulin,Lymphoma
+CAT1054,9,F,Siamese,6,Yes,NotUpToDate,0,0,1,1,0,1,1,0,0,1,Diabetes,Indoor,None,Feline Infectious Peritonitis
+CAT1055,16,F,Bengal,4,Yes,UpToDate,0,1,0,1,0,1,0,1,0,0,CKD,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1056,2,F,Persian,8,No,UpToDate,0,0,1,1,1,1,1,0,1,0,None,Indoor,None,Eosinophilic Granuloma
+CAT1057,12,F,Ragdoll,8,Yes,NotUpToDate,1,0,1,1,1,0,1,0,1,0,None,Indoor,Steroids,Diabetes Mellitus
+CAT1058,3,M,Persian,8,No,NotUpToDate,1,0,0,1,0,1,0,0,0,0,Diabetes,Outdoor,Insulin,Diabetes Mellitus
+CAT1059,7,F,Ragdoll,3,Yes,UpToDate,0,0,0,1,0,1,0,0,0,1,None,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1060,2,F,Domestic,4,No,UpToDate,0,1,0,1,0,0,1,0,1,0,Parasites,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1061,1,F,Ragdoll,7,No,UpToDate,0,0,0,0,1,0,1,0,0,1,Diabetes,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1062,4,M,Maine Coon,8,No,UpToDate,0,1,0,0,0,0,1,1,1,0,CKD,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1063,6,F,Maine Coon,6,No,NotUpToDate,1,1,0,1,0,0,0,1,0,0,None,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1064,1,M,Ragdoll,5,No,UpToDate,0,0,1,1,0,0,1,1,0,0,FIV,Indoor,None,Chronic Kidney Disease
+CAT1065,5,M,Ragdoll,3,No,NotUpToDate,1,1,0,0,0,0,0,0,0,0,Parasites,Outdoor,Insulin,Diabetes Mellitus
+CAT1066,11,M,Persian,6,No,NotUpToDate,0,1,1,0,1,1,0,0,1,0,Parasites,Indoor,Steroids,Diabetes Mellitus
+CAT1067,1,F,Maine Coon,8,No,UpToDate,1,1,0,0,0,1,0,1,1,0,Parasites,Indoor,None,FIV
+CAT1068,15,M,Persian,5,No,UpToDate,0,1,0,1,1,1,1,0,0,0,FIV,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1069,8,F,Maine Coon,6,No,NotUpToDate,1,0,1,1,0,1,0,0,0,0,Diabetes,Outdoor,None,Lymphoma
+CAT1070,10,M,Ragdoll,4,No,NotUpToDate,1,1,0,1,1,0,1,1,1,1,Diabetes,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1071,4,F,Ragdoll,6,Yes,UpToDate,1,0,0,1,0,1,1,1,0,0,FIV,Outdoor,Steroids,Chronic Kidney Disease
+CAT1072,11,M,Ragdoll,8,Yes,UpToDate,0,0,1,0,1,1,1,0,1,1,None,Outdoor,Antibiotics,Lymphoma
+CAT1073,5,F,Siamese,8,Yes,UpToDate,1,0,0,0,1,0,1,0,1,0,FIV,Indoor,None,FIV
+CAT1074,10,M,Domestic,4,Yes,UpToDate,1,1,0,0,0,0,0,1,0,1,FIV,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1075,4,F,Persian,3,Yes,NotUpToDate,0,1,0,0,0,1,0,1,0,0,None,Outdoor,Steroids,Eosinophilic Granuloma
+CAT1076,1,F,Bengal,4,No,UpToDate,0,0,1,1,1,1,1,1,1,1,CKD,Outdoor,None,FIV
+CAT1077,1,F,Persian,4,No,UpToDate,1,0,1,1,0,0,1,1,0,1,Diabetes,Indoor,None,Lymphoma
+CAT1078,14,M,Ragdoll,3,Yes,UpToDate,1,0,0,0,0,1,0,1,0,1,FIV,Indoor,Antibiotics,FIV
+CAT1079,3,F,Persian,8,Yes,NotUpToDate,0,0,0,1,1,0,0,0,1,0,None,Indoor,None,Diabetes Mellitus
+CAT1080,4,F,Domestic,4,No,UpToDate,0,0,1,0,0,0,1,0,1,1,None,Outdoor,Steroids,Feline Infectious Peritonitis
+CAT1081,4,M,Siamese,8,No,NotUpToDate,1,1,0,1,1,0,1,1,1,1,None,Outdoor,Antibiotics,Feline Infectious Peritonitis
+CAT1082,11,F,Persian,5,Yes,UpToDate,0,0,1,1,0,0,1,0,1,1,Parasites,Outdoor,Insulin,Lymphoma
+CAT1083,14,M,Siamese,6,Yes,NotUpToDate,1,1,1,1,0,0,0,1,1,0,Diabetes,Indoor,Insulin,FIV
+CAT1084,13,F,Domestic,7,Yes,UpToDate,0,1,1,1,0,1,0,0,0,0,FIV,Indoor,Steroids,Chronic Kidney Disease
+CAT1085,13,F,Domestic,7,No,NotUpToDate,0,0,1,1,1,0,1,0,0,1,CKD,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1086,3,F,Ragdoll,4,Yes,UpToDate,0,1,1,0,0,1,1,1,0,0,Parasites,Indoor,Steroids,Feline Infectious Peritonitis
+CAT1087,15,M,Ragdoll,4,No,UpToDate,1,0,0,1,0,1,1,1,0,0,FIV,Indoor,Antibiotics,FIV
+CAT1088,6,F,Ragdoll,5,Yes,NotUpToDate,0,1,1,0,1,0,1,0,0,0,Diabetes,Indoor,None,FIV
+CAT1089,5,F,Bengal,6,Yes,NotUpToDate,1,0,0,1,0,1,0,0,0,1,Parasites,Outdoor,Steroids,Feline Infectious Peritonitis
+CAT1090,10,F,Bengal,5,No,UpToDate,1,1,0,0,0,0,0,1,1,1,None,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1091,13,F,Domestic,4,Yes,NotUpToDate,0,1,0,0,0,0,0,0,0,0,CKD,Outdoor,Antibiotics,Diabetes Mellitus
+CAT1092,10,F,Siamese,6,No,NotUpToDate,0,0,0,1,0,0,0,0,0,1,None,Indoor,Insulin,Chronic Kidney Disease
+CAT1093,4,M,Domestic,6,Yes,NotUpToDate,0,1,1,1,1,1,1,1,1,1,None,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1094,8,M,Persian,4,Yes,UpToDate,0,0,1,1,1,1,1,0,0,1,CKD,Outdoor,None,Chronic Kidney Disease
+CAT1095,14,F,Ragdoll,7,Yes,NotUpToDate,0,1,1,1,1,1,1,0,1,0,FIV,Indoor,None,Diabetes Mellitus
+CAT1096,10,M,Persian,7,No,UpToDate,0,1,1,1,1,1,1,1,1,1,Parasites,Outdoor,None,Feline Infectious Peritonitis
+CAT1097,14,M,Domestic,3,No,NotUpToDate,1,0,0,1,0,1,0,1,1,1,CKD,Outdoor,None,Feline Infectious Peritonitis
+CAT1098,12,F,Maine Coon,5,Yes,NotUpToDate,1,1,0,1,0,0,0,1,0,0,FIV,Indoor,None,Diabetes Mellitus
+CAT1099,6,M,Siamese,3,No,NotUpToDate,1,0,1,1,0,0,0,1,0,0,Parasites,Indoor,Steroids,Diabetes Mellitus
+CAT1100,7,M,Persian,5,No,NotUpToDate,1,0,0,1,1,0,0,1,0,1,Parasites,Indoor,Steroids,FIV
+CAT1101,15,F,Persian,6,Yes,NotUpToDate,0,0,1,1,1,1,1,1,0,0,FIV,Outdoor,Steroids,Feline Infectious Peritonitis
+CAT1102,15,M,Persian,7,Yes,NotUpToDate,0,1,1,0,0,1,0,1,0,1,Diabetes,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1103,14,F,Domestic,5,No,UpToDate,1,1,1,0,0,1,1,1,1,0,Diabetes,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1104,14,M,Ragdoll,3,Yes,UpToDate,0,0,0,0,1,1,1,0,1,0,Parasites,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1105,15,F,Siamese,5,No,UpToDate,1,0,0,0,1,1,0,0,0,0,None,Outdoor,Steroids,Feline Infectious Peritonitis
+CAT1106,7,M,Ragdoll,4,No,NotUpToDate,1,1,0,1,1,0,1,1,0,1,None,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1107,5,M,Domestic,4,No,NotUpToDate,1,1,1,1,0,1,0,1,1,0,None,Outdoor,Insulin,Diabetes Mellitus
+CAT1108,4,M,Domestic,8,No,NotUpToDate,0,1,0,1,0,1,0,0,1,1,None,Indoor,None,FIV
+CAT1109,8,F,Persian,7,Yes,UpToDate,1,0,0,0,1,1,1,1,1,1,Diabetes,Indoor,Insulin,FIV
+CAT1110,11,M,Ragdoll,7,Yes,NotUpToDate,0,0,0,0,1,1,1,1,0,1,CKD,Indoor,Antibiotics,Chronic Kidney Disease
+CAT1111,14,M,Siamese,3,No,UpToDate,1,1,1,0,0,0,1,0,0,1,FIV,Outdoor,Antibiotics,Diabetes Mellitus
+CAT1112,1,M,Domestic,4,No,NotUpToDate,0,0,0,1,0,1,1,1,0,0,FIV,Outdoor,Steroids,Lymphoma
+CAT1113,8,F,Maine Coon,8,No,UpToDate,0,0,0,0,0,0,0,0,0,1,Parasites,Outdoor,Antibiotics,Diabetes Mellitus
+CAT1114,3,F,Ragdoll,7,Yes,UpToDate,0,1,1,1,0,1,0,1,1,1,None,Indoor,None,Lymphoma
+CAT1115,10,F,Bengal,3,No,UpToDate,1,0,1,1,1,0,0,0,1,1,Diabetes,Indoor,None,FIV
+CAT1116,11,M,Siamese,8,No,UpToDate,1,0,0,0,0,1,0,1,1,0,Parasites,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1117,2,M,Ragdoll,5,No,UpToDate,1,0,1,1,0,1,0,0,1,1,Diabetes,Outdoor,Steroids,Chronic Kidney Disease
+CAT1118,1,F,Ragdoll,5,No,UpToDate,1,1,0,0,1,0,0,1,0,0,Diabetes,Indoor,Insulin,Lymphoma
+CAT1119,16,F,Persian,5,Yes,UpToDate,1,0,0,0,1,1,1,0,0,0,None,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1120,10,M,Persian,3,No,NotUpToDate,1,0,1,0,0,0,0,1,1,1,FIV,Indoor,Steroids,Feline Infectious Peritonitis
+CAT1121,11,F,Domestic,8,Yes,UpToDate,0,0,1,1,0,0,1,1,0,1,Diabetes,Outdoor,Antibiotics,FIV
+CAT1122,15,F,Bengal,6,No,NotUpToDate,0,0,0,1,0,0,0,0,1,0,Diabetes,Indoor,Steroids,Feline Infectious Peritonitis
+CAT1123,7,F,Bengal,6,No,UpToDate,1,1,1,0,0,1,0,0,0,0,None,Outdoor,Steroids,Lymphoma
+CAT1124,4,F,Persian,6,No,NotUpToDate,0,0,1,0,1,1,0,1,0,1,CKD,Indoor,None,Diabetes Mellitus
+CAT1125,15,M,Ragdoll,5,No,NotUpToDate,0,0,0,0,1,0,1,1,0,0,Parasites,Indoor,Antibiotics,FIV
+CAT1126,2,M,Ragdoll,7,Yes,UpToDate,0,1,0,1,0,0,1,0,1,0,Diabetes,Indoor,Steroids,Eosinophilic Granuloma
+CAT1127,7,M,Domestic,5,Yes,UpToDate,0,1,1,0,1,0,1,1,1,0,None,Outdoor,None,Eosinophilic Granuloma
+CAT1128,6,F,Ragdoll,3,Yes,UpToDate,1,1,1,0,1,1,0,0,0,1,Diabetes,Indoor,None,Diabetes Mellitus
+CAT1129,7,F,Domestic,5,No,UpToDate,1,1,0,0,1,1,1,0,1,1,Diabetes,Indoor,Insulin,Lymphoma
+CAT1130,16,M,Bengal,6,No,NotUpToDate,0,1,1,1,0,0,1,1,0,1,Diabetes,Indoor,Antibiotics,FIV
+CAT1131,3,M,Persian,3,No,NotUpToDate,1,0,0,1,0,0,1,1,0,0,FIV,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1132,5,F,Maine Coon,4,No,NotUpToDate,1,1,0,0,0,0,0,1,0,0,FIV,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1133,1,F,Persian,6,No,NotUpToDate,0,0,0,1,0,0,1,0,1,1,Diabetes,Indoor,Steroids,FIV
+CAT1134,5,M,Persian,5,Yes,NotUpToDate,1,1,1,0,1,1,1,1,0,0,FIV,Outdoor,None,Lymphoma
+CAT1135,1,M,Domestic,7,Yes,UpToDate,0,1,1,0,0,0,1,1,0,1,FIV,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1136,12,F,Ragdoll,7,No,UpToDate,0,0,0,1,1,0,1,0,1,1,FIV,Outdoor,None,Diabetes Mellitus
+CAT1137,1,M,Maine Coon,4,No,NotUpToDate,0,1,1,0,1,1,0,1,0,1,CKD,Outdoor,Steroids,Lymphoma
+CAT1138,15,F,Maine Coon,7,Yes,NotUpToDate,1,1,0,0,0,0,1,0,1,0,CKD,Outdoor,None,Lymphoma
+CAT1139,2,M,Ragdoll,6,No,UpToDate,0,1,1,1,0,0,0,1,0,1,Diabetes,Indoor,Insulin,Lymphoma
+CAT1140,9,F,Maine Coon,5,No,UpToDate,0,0,1,0,0,1,0,1,0,0,Parasites,Outdoor,None,Chronic Kidney Disease
+CAT1141,15,F,Domestic,3,Yes,NotUpToDate,1,1,0,1,1,0,0,0,1,0,Diabetes,Outdoor,None,Diabetes Mellitus
+CAT1142,5,M,Persian,7,No,NotUpToDate,0,0,0,0,1,1,1,0,1,1,Diabetes,Outdoor,None,Lymphoma
+CAT1143,12,M,Siamese,6,No,UpToDate,1,1,1,1,1,1,1,0,0,0,Diabetes,Outdoor,Steroids,Chronic Kidney Disease
+CAT1144,7,F,Bengal,7,No,UpToDate,0,0,1,0,0,1,1,0,1,0,FIV,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1145,9,M,Bengal,6,Yes,UpToDate,1,0,0,0,1,0,1,1,0,0,Diabetes,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1146,15,F,Domestic,8,No,NotUpToDate,1,1,0,0,1,0,1,0,0,0,None,Indoor,Insulin,Chronic Kidney Disease
+CAT1147,7,F,Domestic,4,Yes,NotUpToDate,1,0,0,1,0,1,1,1,1,0,CKD,Indoor,Insulin,Diabetes Mellitus
+CAT1148,15,F,Persian,4,Yes,NotUpToDate,1,1,0,0,1,1,1,0,0,0,FIV,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1149,16,F,Maine Coon,6,No,NotUpToDate,0,1,1,0,0,0,1,1,1,1,Parasites,Indoor,Insulin,FIV
+CAT1150,6,M,Siamese,3,No,NotUpToDate,0,1,1,0,1,1,1,0,1,0,Parasites,Outdoor,Steroids,Chronic Kidney Disease
+CAT1151,9,F,Siamese,5,Yes,NotUpToDate,0,1,0,0,1,1,1,0,1,0,Parasites,Outdoor,Steroids,Chronic Kidney Disease
+CAT1152,10,M,Bengal,7,No,UpToDate,1,1,0,0,0,1,0,0,1,0,Diabetes,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1153,3,M,Domestic,7,No,NotUpToDate,0,0,0,1,1,0,1,1,0,0,None,Indoor,None,Chronic Kidney Disease
+CAT1154,4,M,Maine Coon,7,No,NotUpToDate,0,1,0,1,0,1,1,1,1,0,Parasites,Outdoor,Steroids,Diabetes Mellitus
+CAT1155,4,M,Ragdoll,8,Yes,UpToDate,1,1,1,1,0,1,0,0,1,0,CKD,Indoor,None,Eosinophilic Granuloma
+CAT1156,11,M,Domestic,7,No,UpToDate,1,1,1,0,0,1,0,1,0,1,Diabetes,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1157,10,M,Persian,6,Yes,NotUpToDate,0,1,0,1,1,0,0,1,0,1,FIV,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1158,4,F,Bengal,7,Yes,UpToDate,1,0,1,0,1,0,1,1,1,0,None,Outdoor,Antibiotics,FIV
+CAT1159,7,M,Maine Coon,7,No,NotUpToDate,0,1,0,1,0,1,1,0,0,1,Parasites,Indoor,Insulin,Chronic Kidney Disease
+CAT1160,14,F,Siamese,7,Yes,UpToDate,0,1,1,1,1,1,0,0,1,1,None,Outdoor,None,Eosinophilic Granuloma
+CAT1161,9,F,Siamese,5,Yes,NotUpToDate,1,1,0,1,0,1,1,1,0,1,CKD,Outdoor,Steroids,Diabetes Mellitus
+CAT1162,5,F,Maine Coon,6,Yes,UpToDate,0,0,0,0,0,0,0,1,0,1,CKD,Outdoor,Steroids,Lymphoma
+CAT1163,6,M,Ragdoll,3,Yes,NotUpToDate,1,1,0,1,0,1,0,0,0,1,None,Indoor,Antibiotics,FIV
+CAT1164,16,M,Ragdoll,4,No,NotUpToDate,0,0,1,1,1,1,0,1,0,0,Parasites,Indoor,Insulin,Eosinophilic Granuloma
+CAT1165,10,F,Ragdoll,4,No,UpToDate,1,1,0,1,1,1,0,0,1,1,Parasites,Outdoor,None,Diabetes Mellitus
+CAT1166,6,F,Maine Coon,5,Yes,NotUpToDate,0,0,1,0,1,0,1,1,0,0,Diabetes,Indoor,Steroids,Lymphoma
+CAT1167,15,M,Domestic,7,Yes,UpToDate,1,1,0,1,0,0,0,1,0,0,Diabetes,Indoor,Insulin,Diabetes Mellitus
+CAT1168,4,M,Maine Coon,7,No,UpToDate,0,0,0,1,0,0,1,1,1,0,FIV,Outdoor,Antibiotics,Eosinophilic Granuloma
+CAT1169,8,M,Ragdoll,5,No,NotUpToDate,1,0,0,1,0,0,0,1,0,1,None,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1170,1,M,Siamese,3,No,UpToDate,0,1,0,0,1,0,0,0,1,1,Diabetes,Outdoor,None,FIV
+CAT1171,13,F,Persian,6,No,NotUpToDate,0,1,1,0,1,0,0,1,0,1,FIV,Outdoor,Insulin,Lymphoma
+CAT1172,13,F,Bengal,7,No,UpToDate,1,1,1,0,1,0,0,1,0,1,CKD,Outdoor,None,Lymphoma
+CAT1173,1,M,Domestic,3,No,NotUpToDate,1,1,1,0,1,0,1,0,1,0,Diabetes,Outdoor,Insulin,FIV
+CAT1174,1,F,Bengal,8,No,UpToDate,0,1,0,0,1,0,0,1,1,1,FIV,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1175,3,F,Maine Coon,4,No,UpToDate,0,0,0,1,1,1,0,0,0,0,FIV,Indoor,None,Feline Infectious Peritonitis
+CAT1176,6,F,Ragdoll,5,Yes,UpToDate,1,0,1,0,0,1,1,1,1,0,None,Indoor,Antibiotics,Diabetes Mellitus
+CAT1177,12,M,Maine Coon,6,No,NotUpToDate,0,0,0,1,1,1,1,1,1,0,Parasites,Indoor,Steroids,Diabetes Mellitus
+CAT1178,14,M,Maine Coon,3,Yes,NotUpToDate,1,1,0,0,0,1,0,1,0,0,FIV,Outdoor,Insulin,Diabetes Mellitus
+CAT1179,9,F,Persian,8,Yes,NotUpToDate,0,1,1,0,0,0,0,1,1,0,Parasites,Indoor,Antibiotics,Eosinophilic Granuloma
+CAT1180,4,F,Ragdoll,3,No,NotUpToDate,1,0,0,0,1,1,0,0,0,1,Parasites,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1181,12,F,Ragdoll,3,Yes,UpToDate,1,1,1,1,0,0,1,1,0,0,FIV,Indoor,None,Diabetes Mellitus
+CAT1182,14,F,Maine Coon,3,No,NotUpToDate,1,0,1,1,1,1,1,0,0,0,CKD,Outdoor,None,Eosinophilic Granuloma
+CAT1183,14,M,Ragdoll,3,No,UpToDate,0,0,0,1,0,0,0,1,0,1,Diabetes,Outdoor,None,FIV
+CAT1184,16,F,Ragdoll,5,Yes,UpToDate,0,1,1,0,0,0,1,0,1,0,Parasites,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1185,1,M,Ragdoll,7,Yes,UpToDate,0,0,1,0,1,1,1,0,0,0,Parasites,Outdoor,None,Chronic Kidney Disease
+CAT1186,13,F,Bengal,7,Yes,UpToDate,0,0,0,0,1,1,1,1,1,0,FIV,Indoor,Antibiotics,FIV
+CAT1187,5,M,Maine Coon,7,Yes,NotUpToDate,1,1,1,1,1,0,0,0,0,0,Diabetes,Outdoor,None,Chronic Kidney Disease
+CAT1188,11,M,Bengal,4,No,UpToDate,0,0,0,1,0,0,0,0,1,1,CKD,Outdoor,None,Diabetes Mellitus
+CAT1189,15,M,Maine Coon,5,Yes,NotUpToDate,1,1,0,1,1,1,0,1,0,0,FIV,Indoor,None,FIV
+CAT1190,8,M,Persian,8,No,NotUpToDate,0,0,1,0,1,1,0,0,0,0,CKD,Outdoor,None,Feline Infectious Peritonitis
+CAT1191,3,F,Ragdoll,3,No,NotUpToDate,1,1,1,0,1,1,1,1,1,1,Parasites,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1192,4,M,Siamese,6,Yes,NotUpToDate,1,0,1,0,1,1,0,0,0,1,None,Outdoor,Insulin,FIV
+CAT1193,8,F,Bengal,5,Yes,UpToDate,0,1,0,0,1,1,0,0,0,0,None,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1194,7,F,Persian,7,No,UpToDate,0,1,1,1,1,1,1,0,0,1,None,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1195,8,M,Bengal,8,No,NotUpToDate,1,1,1,1,0,0,0,1,0,0,CKD,Outdoor,Antibiotics,Lymphoma
+CAT1196,7,M,Ragdoll,6,No,UpToDate,1,1,1,0,0,1,1,1,1,1,Parasites,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1197,11,F,Bengal,3,No,UpToDate,1,0,0,0,0,0,1,1,0,1,None,Outdoor,Insulin,Feline Infectious Peritonitis
+CAT1198,2,M,Persian,7,No,UpToDate,0,0,0,1,1,0,1,1,1,1,Parasites,Indoor,Insulin,Chronic Kidney Disease
+CAT1199,6,M,Maine Coon,5,Yes,NotUpToDate,0,1,0,0,1,1,0,1,1,1,None,Outdoor,Antibiotics,Chronic Kidney Disease
+CAT1200,1,F,Siamese,4,No,UpToDate,1,0,0,1,0,1,1,0,0,1,None,Indoor,Insulin,Diabetes Mellitus
+CAT1201,2,M,Persian,6,Yes,NotUpToDate,0,1,0,1,1,0,1,0,0,1,None,Indoor,Antibiotics,Feline Infectious Peritonitis
+CAT1202,12,M,Siamese,8,No,UpToDate,0,0,1,1,1,0,1,1,0,0,None,Outdoor,Steroids,Diabetes Mellitus
+CAT1203,14,F,Bengal,7,Yes,UpToDate,1,0,1,1,1,0,1,1,1,1,CKD,Indoor,Steroids,Chronic Kidney Disease
+CAT1204,11,F,Maine Coon,7,Yes,NotUpToDate,1,0,1,0,0,0,1,1,0,0,Diabetes,Indoor,Antibiotics,FIV
+CAT1205,7,F,Siamese,5,No,UpToDate,1,0,0,0,0,0,0,1,0,1,Diabetes,Indoor,Steroids,Eosinophilic Granuloma
+CAT1206,10,M,Domestic,6,Yes,NotUpToDate,0,0,1,1,1,1,1,1,1,0,Parasites,Outdoor,None,Feline Infectious Peritonitis
+CAT1207,14,M,Ragdoll,5,No,UpToDate,1,0,0,0,1,0,0,1,1,1,Diabetes,Indoor,None,Chronic Kidney Disease
+CAT1208,6,M,Ragdoll,5,Yes,UpToDate,0,0,1,0,0,0,1,1,0,0,CKD,Indoor,Antibiotics,FIV
+CAT1209,7,F,Maine Coon,6,No,NotUpToDate,1,1,0,0,1,0,1,0,1,0,Parasites,Outdoor,Steroids,Lymphoma
+CAT1210,1,M,Siamese,8,No,NotUpToDate,1,1,0,0,0,1,0,1,0,1,Diabetes,Indoor,Steroids,Eosinophilic Granuloma
+CAT1211,11,F,Maine Coon,3,No,UpToDate,0,1,0,1,1,1,1,1,1,0,Parasites,Indoor,Insulin,Feline Infectious Peritonitis
+CAT1212,4,F,Bengal,6,Yes,NotUpToDate,1,0,1,1,1,1,1,1,0,0,CKD,Outdoor,Insulin,Diabetes Mellitus
+CAT1213,8,M,Siamese,6,No,NotUpToDate,1,1,0,0,0,1,1,1,0,1,Parasites,Indoor,None,Diabetes Mellitus
+CAT1214,8,M,Maine Coon,4,Yes,UpToDate,0,0,1,0,0,0,1,1,0,1,CKD,Outdoor,Insulin,Chronic Kidney Disease
+CAT1215,5,F,Maine Coon,5,Yes,UpToDate,0,0,0,1,1,1,0,1,0,0,None,Indoor,None,Eosinophilic Granuloma
+CAT1216,16,F,Ragdoll,8,Yes,UpToDate,1,0,0,1,1,0,0,0,1,1,FIV,Indoor,None,FIV
+CAT1217,7,M,Ragdoll,6,Yes,UpToDate,0,0,0,0,1,1,1,1,1,1,Parasites,Outdoor,Insulin,Eosinophilic Granuloma
+CAT1218,4,F,Maine Coon,7,No,UpToDate,1,1,0,1,1,0,1,0,1,1,None,Indoor,None,Diabetes Mellitus
+CAT1219,4,F,Ragdoll,6,No,NotUpToDate,0,1,0,0,0,1,0,0,1,1,None,Indoor,Steroids,FIV
